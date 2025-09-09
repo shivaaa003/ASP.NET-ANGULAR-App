@@ -1,0 +1,33 @@
+{
+    "version": "0.2.0",
+    "compounds": [
+      {
+        "name": "Launch Full Stack",
+        "configurations": ["Launch API", "Launch Angular"]
+      }
+    ],
+    "configurations": [
+      {
+        "name": "Launch API",
+        "type": "coreclr",
+        "request": "launch",
+        "preLaunchTask": "build-api",
+        "program": "${workspaceFolder}/MyApp/bin/Debug/net9.0/MyApp.dll",
+        "cwd": "${workspaceFolder}/MyApp",
+        "stopAtEntry": false,
+        "serverReadyAction": {
+          "action": "openExternally",
+          "pattern": "Now listening on:\\s+(https?://\\S+)"
+        }
+      },
+      {
+        "name": "Launch Angular",
+        "type": "pwa-chrome",
+        "request": "launch",
+        "preLaunchTask": "npm: start-client",
+        "url": "http://localhost:4200",
+        "webRoot": "${workspaceFolder}/ClientApp/src"
+      }
+    ]
+  }
+  

@@ -1,0 +1,12 @@
+# ASP.NET Core
+MyApp/bin/
+MyApp/obj/
+*.log
+*.vs/
+MyApp/wwwroot/
+
+# Angular
+client-app/node_modules/
+client-app/dist/
+client-app/.angular/
+client-app/.vscode/
